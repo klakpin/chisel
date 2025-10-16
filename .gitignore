@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Backups created by bootstrap
+dotfiles_backup_*/
+
+# Editors
+.vscode/
+.idea/

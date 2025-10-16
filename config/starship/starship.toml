@@ -1,0 +1,39 @@
+add_newline = false
+
+
+format = """
+$directory\
+$fill\
+$cmd_duration\
+$python\
+$time\
+$line_break\
+$character
+"""
+
+[cmd_duration]
+style = "#858558"
+
+[python]
+symbol = " "
+style = "#00b2b1"
+
+[fill]
+symbol = "—"
+style = "fg:#6c6c6c"
+
+[directory]
+format = "[$path]($style) "
+style = "cyan"
+truncation_length = 6
+truncate_to_repo = false
+fish_style_pwd_dir_length = 0
+truncation_symbol = "…/"
+home_symbol = "~"
+
+[time]
+disabled = false
+# Leading space keeps a gap after the em-dashes
+format = " [$time]($style)"
+time_format = "%H:%M:%S"
+style = "#4a7a7a"
