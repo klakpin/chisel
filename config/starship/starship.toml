@@ -1,6 +1,5 @@
 add_newline = false
 
-
 format = """
 $directory\
 $fill\
@@ -33,7 +32,6 @@ home_symbol = "~"
 
 [time]
 disabled = false
-# Leading space keeps a gap after the em-dashes
 format = " [$time]($style)"
 time_format = "%H:%M:%S"
 style = "#4a7a7a"
